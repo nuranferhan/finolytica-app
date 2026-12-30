@@ -443,6 +443,7 @@ Copyright (c) 2026 Nuran Ferhan Kasap. All rights reserved.
 No permission is granted to use, copy, modify or distribute this code without written permission.
 
 Third-party components remain under their own licenses.
+
 ---
 
 **Tech Stack:** Flutter • Supabase • GetX • Alpha Vantage API • Grok API • Material Design 3 • PostgreSQL
