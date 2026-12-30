@@ -2,7 +2,6 @@
 
 <div align="center">
  <img src="https://img.shields.io/badge/Finolytica-Flutter%20Finance-4CAF50?style=for-the-badge" alt="Finolytica" />
- <img src="https://img.shields.io/badge/License-MIT-06B6D4?style=for-the-badge" alt="License" />
  <img src="https://img.shields.io/badge/Flutter-3.32+-02569B?style=for-the-badge&logo=flutter" alt="Flutter" />
  <img src="https://img.shields.io/badge/Supabase-Backend-3ECF8E?style=for-the-badge&logo=supabase" alt="Supabase" />
 </div>
@@ -439,8 +438,11 @@ The application demonstrates advanced concepts including real time data synchron
 
 ## License
 
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+Copyright (c) 2026 Nuran Ferhan Kasap. All rights reserved.
 
+No permission is granted to use, copy, modify or distribute this code without written permission.
+
+Third-party components remain under their own licenses.
 ---
 
 **Tech Stack:** Flutter • Supabase • GetX • Alpha Vantage API • Grok API • Material Design 3 • PostgreSQL
